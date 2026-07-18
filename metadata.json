@@ -1,0 +1,6 @@
+{
+  "name": "Project Management Tool",
+  "description": "A collaborative team board for project management with task tracking, user assignments, messaging comments, and real-time updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
